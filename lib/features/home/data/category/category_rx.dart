@@ -17,9 +17,7 @@ final class CategoryRX extends RxResponseInt<List<CategoryModel>> {
       return handleErrorWithReturn(error);
     }
   }
-
-  // No toast here: the product list already reports network problems and the
-  // chip row simply falls back to "All".
+  
   @override
   handleErrorWithReturn(dynamic error) {
     log(error.toString());

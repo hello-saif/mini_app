@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:mini_app/common_widget/cart_badge_button.dart';
 import 'package:mini_app/features/cart/model/cart_models.dart';
 import 'package:mini_app/features/cart/presentation/cart_screen.dart';
-import 'package:mini_app/features/home/data/product_details_rx.dart';
+import 'package:mini_app/features/home/data/product_details/product_details_rx.dart';
 import 'package:mini_app/features/home/model/product_models.dart';
 import 'package:mini_app/features/product_details/presentation/widget/add_to_cart_bar.dart';
 import 'package:mini_app/features/product_details/presentation/widget/product_image_gallery.dart';

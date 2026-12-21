@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:mini_app/features/home/model/product_models.dart';
 import 'search_product_api.dart';
-import 'paged_product_rx.dart';
+import '../paged_product_rx.dart';
 
 final class SearchProductRX extends PagedProductRX {
   final api = SearchProductApi.instance;

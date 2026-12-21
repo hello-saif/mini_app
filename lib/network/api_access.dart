@@ -1,10 +1,10 @@
 import 'package:mini_app/features/cart/data/cart_storage.dart';
 import 'package:mini_app/features/cart/data/cart_rx.dart';
 import 'package:mini_app/features/home/model/product_models.dart';
-import 'package:mini_app/features/home/data/category_product_rx.dart';
-import 'package:mini_app/features/home/data/category_rx.dart';
-import 'package:mini_app/features/home/data/product_list_rx.dart';
-import 'package:mini_app/features/home/data/search_product_rx.dart';
+import 'package:mini_app/features/home/data/category_product/category_product_rx.dart';
+import 'package:mini_app/features/home/data/category/category_rx.dart';
+import 'package:mini_app/features/home/data/product_list/product_list_rx.dart';
+import 'package:mini_app/features/home/data/search_product/search_product_rx.dart';
 import 'package:mini_app/features/theme/theme_rx.dart';
 import 'package:rxdart/rxdart.dart';
 import 'package:shared_preferences/shared_preferences.dart';

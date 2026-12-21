@@ -1,6 +1,6 @@
 import 'package:mini_app/features/home/model/product_models.dart';
 import 'category_product_api.dart';
-import 'paged_product_rx.dart';
+import '../paged_product_rx.dart';
 
 final class CategoryProductRX extends PagedProductRX {
   final api = CategoryProductApi.instance;
@@ -9,7 +9,6 @@ final class CategoryProductRX extends PagedProductRX {
 
   String _slug = '';
 
-  /// Chip tap: load first page of that category.
   Future<void> selectCategory(String slug) {
     _slug = slug;
     return fetchFirstPage();

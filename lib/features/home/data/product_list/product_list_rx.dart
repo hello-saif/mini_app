@@ -1,6 +1,6 @@
 import 'package:mini_app/features/home/model/product_models.dart';
 import 'product_list_api.dart';
-import 'paged_product_rx.dart';
+import '../paged_product_rx.dart';
 
 final class ProductListRX extends PagedProductRX {
   final api = ProductListApi.instance;

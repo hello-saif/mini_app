@@ -1,8 +1,4 @@
-import 'dart:developer';
 import 'dart:io';
-import 'dart:nativewrappers/_internal/vm/lib/internal_patch.dart';
-
-import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
 import 'package:mini_app/network/test_response_model.dart';
 import 'package:rxdart/streams.dart';

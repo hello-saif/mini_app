@@ -340,6 +340,7 @@ class TestScreen extends StatefulWidget {
 }
 
 class _TestScreenState extends State<TestScreen> {
+  late Future<TestResponseModel> apiData;
   @override
   void initState() {
     super.initState();

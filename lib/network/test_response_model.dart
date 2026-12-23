@@ -228,7 +228,7 @@ enum ReturnPolicy {
   THE_60_DAYS_RETURN_POLICY,
   THE_7_DAYS_RETURN_POLICY,
   THE_90_DAYS_RETURN_POLICY,
-}
+} //New But must be deleted
 
 final returnPolicyValues = EnumValues({
   "No return policy": ReturnPolicy.NO_RETURN_POLICY,
